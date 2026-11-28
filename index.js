@@ -324,8 +324,8 @@ rl.on("line", async (line) => {
           }
         },
         serverInfo: {
-          name: "diogenes-dev-utilities-mcp",
-          version: "1.4.0"
+          name: "diogenes-agent-core-mcp",
+          version: "1.0.0"
         }
       }
     };
